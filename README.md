@@ -3,6 +3,11 @@
 Tableau de bord interactif sur l'historique des feux de forêt au Québec, construit dans Power BI Desktop à partir des données ouvertes du ministère des Ressources naturelles et des Forêts (MRNF).
 
 **Aperçu rapide :** [tableau de bord en PDF](feux_quebec_tableau_de_bord.pdf) · fichier Power BI : [`feux_quebec.pbix`](feux_quebec.pbix) (à ouvrir avec Power BI Desktop, gratuit)
+![Vue d'ensemble](captures/page1_vue_ensemble.png)
+
+![Causes et saisons](captures/page2_causes_saisons.png)
+
+![Grands feux et zones de protection](captures/page3_grands_feux.png)
 
 ## Questions
 
